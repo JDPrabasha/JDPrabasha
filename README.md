@@ -178,8 +178,37 @@ A tiny transformer that learns to reverse sequences · differential testing in 5
 <br>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-writing-dark.svg">
+  <img alt="03 Writing" src="assets/h-writing-light.svg" width="100%">
+</picture>
+
+<table>
+<tr>
+<td width="140" align="center" valign="middle">
+<a href="https://dulajdecodes.substack.com"><img src="https://img.shields.io/badge/Substack-Dulaj_Decodes-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Dulaj Decodes on Substack"></a>
+</td>
+<td valign="middle">
+
+**Dulaj Decodes** — *I share my notes on building a life around sustainable systems.*<br>
+<sub>Time, attention, language, and writing when a machine can do it too. Latest posts, refreshed daily:</sub>
+
+</td>
+</tr>
+</table>
+
+<!-- BLOG-POST-LIST:START -->
+- [**Fluency was just your mistress. She doesn’t settle**](https://dulajdecodes.substack.com/p/fluency-was-just-your-mistress-she) &nbsp;<sub>`Dec 4, 2026`</sub><br><sub>Pfft ... you and your fake accent</sub>
+- [**I have 24 hours. You have 24 hours. Mine are longer. We are not the same.**](https://dulajdecodes.substack.com/p/i-have-24-hours-you-have-24-hours) &nbsp;<sub>`Sep 22, 2026`</sub><br><sub>Buckle up, Matthew — today, we stretch time.</sub>
+- [**Writing in the age of AI**](https://dulajdecodes.substack.com/p/writing-in-the-age-of-ai) &nbsp;<sub>`Sep 17, 2026`</sub><br><sub>William Zinsser notes from the grave</sub>
+<!-- BLOG-POST-LIST:END -->
+
+<p align="right"><a href="https://dulajdecodes.substack.com/subscribe"><b>Subscribe →</b></a></p>
+
+<br>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-bench-dark.svg">
-  <img alt="03 The bench" src="assets/h-bench-light.svg" width="100%">
+  <img alt="04 The bench" src="assets/h-bench-light.svg" width="100%">
 </picture>
 
 <table>
@@ -194,7 +223,7 @@ A tiny transformer that learns to reverse sequences · differential testing in 5
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-notes-dark.svg">
-  <img alt="04 Lab notes" src="assets/h-notes-light.svg" width="100%">
+  <img alt="05 Lab notes" src="assets/h-notes-light.svg" width="100%">
 </picture>
 
 | | |
@@ -210,7 +239,7 @@ A tiny transformer that learns to reverse sequences · differential testing in 5
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg">
-  <img alt="05 Activity" src="assets/h-activity-light.svg" width="100%">
+  <img alt="06 Activity" src="assets/h-activity-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -219,13 +248,12 @@ A tiny transformer that learns to reverse sequences · differential testing in 5
 </picture>
 
 <p align="center">
-  <sub>🎓 Software Engineering · University of Colombo School of Computing &nbsp;·&nbsp; ✍️ I also write and design &nbsp;·&nbsp; 💬 ask me about springs, EPUBs or agent loops</sub>
+  <sub>🎓 Software Engineering · University of Colombo School of Computing &nbsp;·&nbsp; ✍️ I write at <a href="https://dulajdecodes.substack.com">Dulaj Decodes</a> &nbsp;·&nbsp; 💬 ask me about springs, EPUBs or agent loops</sub>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/company/overman-labs/"><img src="https://img.shields.io/badge/LinkedIn-Overman_Labs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/adow_dulaj"><img src="https://img.shields.io/badge/Instagram-adow__dulaj-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.instagram.com/offdaytodos/"><img src="https://img.shields.io/badge/Instagram-offdaytodos-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="offday Instagram"></a>
+  <a href="https://dulajdecodes.substack.com"><img src="https://img.shields.io/badge/Substack-Dulaj_Decodes-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
 </p>
 
 <picture>

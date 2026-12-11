@@ -167,9 +167,10 @@ def footer(t):
 SECTIONS = {
     "experiments": ("01", "Experiments", "three habits · three hypotheses"),
     "research": ("02", "Research &amp; teaching", "agents · tests · transformers"),
-    "bench": ("03", "The bench", "tools I reach for"),
-    "notes": ("04", "Lab notes", "what I've learned so far"),
-    "activity": ("05", "Activity", "the snake eats my commits"),
+    "writing": ("03", "Writing", "dulaj decodes · notes on sustainable systems"),
+    "bench": ("04", "The bench", "tools I reach for"),
+    "notes": ("05", "Lab notes", "what I've learned so far"),
+    "activity": ("06", "Activity", "the snake eats my commits"),
 }
 
 for name, t in THEMES.items():
