@@ -190,7 +190,7 @@ A tiny transformer that learns to reverse sequences · differential testing in 5
 <td valign="middle">
 
 **Dulaj Decodes** — *I share my notes on building a life around sustainable systems.*<br>
-<sub>Time, attention, language, and writing when a machine can do it too. Latest posts, refreshed daily:</sub>
+<sub>Time, attention, language, and writing when a machine can do it too. Latest posts:</sub>
 
 </td>
 </tr>
