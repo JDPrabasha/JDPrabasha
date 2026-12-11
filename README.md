@@ -92,7 +92,7 @@ For ABN contractors in Australia. Slide a finger across the days you worked → 
 <img src="assets/apps/shelfish-icon.png" width="56" align="left" alt="shelfish icon">
 
 **shelfish** &nbsp;<sub>`EXP-003`</sub><br>
-<sub>🟡 Coming to Google Play</sub>
+<sub>🟢 Running · Android · Google Play</sub>
 
 <br clear="left">
 
@@ -105,6 +105,7 @@ Real page curls, a recap when it's been a while, read-aloud, and a daily goal sm
 <p align="center"><img src="assets/apps/shelfish-screen.jpg" width="190" alt="shelfish library screen"></p>
 
 <p align="center">
+<a href="https://play.google.com/store/apps/details?id=app.shelfish"><img src="https://img.shields.io/badge/Google_Play-000?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play"></a>
 <a href="https://shelfishbooks.com"><img src="https://img.shields.io/badge/shelfishbooks.com-e5202f?style=flat-square" alt="Website"></a>
 </p>
 
@@ -122,7 +123,7 @@ Real page curls, a recap when it's been a while, read-aloud, and a daily goal sm
 |:---:|---|---|---|---|
 | 001 | **offday** | Feeling behind | iOS · Android | 🟢 Running |
 | 002 | **migami** | Invoicing | iOS | 🟢 Running |
-| 003 | **shelfish** | Reading | Android | 🟡 Coming soon |
+| 003 | **shelfish** | Reading | Android | 🟢 Running |
 | 004 | ██████ | ████████ | ███ | 🧪 In the lab |
 | 005 | ████ | ██████ | █████ | 💭 Hypothesis |
 
