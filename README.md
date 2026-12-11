@@ -89,7 +89,7 @@ For ABN contractors in Australia. Slide a finger across the days you worked → 
 </td>
 <td width="33%" valign="top">
 
-<img src="assets/apps/shelfish-icon.png" width="56" align="left" alt="shelfish icon">
+<img src="assets/apps/shelfish-icon-play.png" width="56" align="left" alt="shelfish icon">
 
 **shelfish** &nbsp;<sub>`EXP-003`</sub><br>
 <sub>🟢 Running · Android · Google Play</sub>
